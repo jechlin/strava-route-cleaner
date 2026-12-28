@@ -9,13 +9,11 @@ one after another.
 
 ## Install
 
-1. Open [bookmarklet.txt](bookmarklet.txt) and copy the whole of it (one long line
-   starting `javascript:`).
-2. Add a bookmark in your browser, on the bookmarks bar, and paste that as its address.
-   Name it "Tidy Strava routes".
+Open <https://jechlin.github.io/strava-route-cleaner/> and drag the orange
+**Tidy Strava routes** link to your bookmarks bar.
 
-If you have the files on your computer, opening `install.html` is easier: it has a link
-to drag to the bookmarks bar.
+Or by hand: copy the whole of [bookmarklet.txt](bookmarklet.txt) (one long line starting
+`javascript:`) and paste it as the address of a new bookmark.
 
 ## Use
 
@@ -41,9 +39,9 @@ reported as not deleted.
 ## Changing it
 
 The source is [src/route-cleaner.js](src/route-cleaner.js). `node build.mjs` turns it
-into `bookmarklet.txt` and `install.html` (commit those too: they are what people
+into `bookmarklet.txt` and `index.html` (commit those too: they are what people
 install). Use `/* */` comments only in the source, since it becomes a single address.
 
 To try changes without reinstalling, run `node dev.mjs` and use the second bookmark on
-`install.html`, "Tidy routes (dev)": it loads the source as it is now each time it is
+`index.html`, "Tidy routes (dev)": it loads the source as it is now each time it is
 clicked.

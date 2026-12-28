@@ -1,4 +1,4 @@
-// Serves src/route-cleaner.js to the development bookmark (see install.html), fresh on
+// Serves src/route-cleaner.js to the development bookmark (see index.html), fresh on
 // every click. Run: node dev.mjs
 import { createServer } from "node:http";
 import { readFileSync } from "node:fs";

@@ -1,5 +1,5 @@
 // Turns src/route-cleaner.js into a bookmarklet: bookmarklet.txt (the address itself)
-// and install.html (a page with a link to drag to the bookmarks bar).
+// and index.html (a page with a link to drag to the bookmarks bar).
 // Run: node build.mjs
 import { readFileSync, writeFileSync } from "node:fs";
 
@@ -57,5 +57,5 @@ and may stop working if they change the page.</p>
 computer, every time it is clicked. Chrome may ask once whether strava.com may reach this
 computer; allow it. It only works while that server is running.</p>
 `;
-writeFileSync(new URL("install.html", here), html);
+writeFileSync(new URL("index.html", here), html);
 console.log(`bookmarklet: ${href.length} characters`);
